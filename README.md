@@ -1,5 +1,7 @@
 # RPR 3-DOF Robotic Manipulator — Kinematics, Dynamics & Trajectory Planning
 
+**[Interactive simulation](https://uchiha05134.github.io/Uchiha05134/projects/rpr.html)**
+
 Robotics coursework project (Robotics CEP), GIK Institute of Engineering Sciences & Technology.
 Team: Muhammad Ahmed Shakeel, Hashim Shabbir, Hazim Azhar, Sheikh Abdul Basit.
 
